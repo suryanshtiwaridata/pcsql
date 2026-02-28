@@ -1,0 +1,9 @@
+[
+    {"id": 1, "name": "Laptop",      "category": "Electronics", "price": 999.99,  "in_stock": true},
+    {"id": 2, "name": "Headphones",  "category": "Electronics", "price": 149.50,  "in_stock": true},
+    {"id": 3, "name": "Desk Chair",  "category": "Furniture",   "price": 299.00,  "in_stock": false},
+    {"id": 4, "name": "Notebook",    "category": "Stationery",  "price": 12.99,   "in_stock": true},
+    {"id": 5, "name": "Monitor",     "category": "Electronics", "price": 450.00,  "in_stock": true},
+    {"id": 6, "name": "Bookshelf",   "category": "Furniture",   "price": 189.99,  "in_stock": false},
+    {"id": 7, "name": "Pen Set",     "category": "Stationery",  "price": 24.99,   "in_stock": true}
+]

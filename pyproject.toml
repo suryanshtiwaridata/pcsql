@@ -1,0 +1,21 @@
+[build-system]
+requires = ["scikit-build-core>=0.8", "pybind11>=2.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "pcsql"
+version = "0.1.0"
+description = "SQL on files — CSV & JSON powered by a columnar C++ engine"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Suryansh"},
+]
+dependencies = []
+
+[project.scripts]
+pcsql = "pcsql.repl:main"
+
+[tool.scikit-build]
+wheel.packages = ["src/python/pcsql"]
+cmake.build-type = "Release"
